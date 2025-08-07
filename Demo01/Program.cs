@@ -130,23 +130,7 @@
             #endregion
 
             #region Generics [IComparable With Bubble Sort]
-            //int[] arr = { 1, 2, 5, 8, 0, -5, 60 };
-
-            ////For integer
-            //Helper.BubbleSort(arr);
-            //Helper.PrintArray(arr);
-
-            ////For User Defined Data type Ponit
-            //Point P01 = new() { X = 1, Y = 2 };
-            //Point P02 = new() { X = 0, Y = 4 };
-            //Point P03 = new() { X = 5, Y = 6 };
-            //Point P04 = new() { X = 5, Y = 0 };
-
-            //Point[] points = { P01, P02, P03, P04 };
-            //Helper.BubbleSort(points);
-            //Helper.PrintArray(points);
-
-            //For User Defined Data type Employee
+            ////For User Defined Data type Employee
             //Employee E01 = new Employee() { Id = 4, Name = "Hussein", Age = 20, Salary = 11000 };
             //Employee E02 = new Employee() { Id = 3, Name = "Mahmoud", Age = 21, Salary = 15000 };
             //Employee E03 = new Employee() { Id = 1, Name = "Fouad", Age = 25, Salary = 1000 };
@@ -154,8 +138,17 @@
 
             //Employee[] employees = { E01, E02, E03, E04 };
 
+
+            //Console.WriteLine("Sorting based on Salary");
             //Helper.BubbleSort(employees, new EmployeeComparerSalary());
             //Helper.PrintArray(employees);
+
+            //Console.WriteLine();
+
+            //Console.WriteLine("Sorting based on Name Length");
+            //Helper.BubbleSort(employees, new EmployeeComparerNameLength());
+            //Helper.PrintArray(employees);
+
             #endregion
 
             #region Genarics Constraints

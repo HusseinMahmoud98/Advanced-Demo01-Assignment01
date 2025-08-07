@@ -38,7 +38,7 @@ namespace Demo01
     {
         public int Compare(Employee? x, Employee? y)
         {
-            return x.Name.Length.CompareTo(y.Name);
+            return x.Name.Length.CompareTo(y.Name.Length);
         }
     }
 
