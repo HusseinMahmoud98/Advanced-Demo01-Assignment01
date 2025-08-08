@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Assignment01
 {
-    internal class Range<T> where T : INumber, IComparable<T>
+    internal class Range<T> where T : System.Numerics.INumber<T>
     {
         public T Minimum { get; set; }
         public T Maximum { get; set; }
@@ -17,64 +17,18 @@ namespace Assignment01
         public Range(T min,  T max)
         {
             Minimum = min;
-            Maximum = max;
-        }
-
-        public Range()
-        {
+            Maximum = max>=min? max:min;
         }
 
         public bool IsInRange(T value)
         {
-            return CompareTo(Maximum) < 0 && CompareTo(Minimum) > 0 ; 
+            return value >= Minimum && value <= Maximum; 
         }
 
-     
-
-        public int CompareTo(T? other)
+        public T Length()
         {
-            throw new NotImplementedException();
-        }
-
-
-        public static bool operator <(Range<T> left, Range<T> right)
-        {
-            return left.CompareTo(right) < 0;
-        }
-
-        public static bool operator <=(Range<T> left, Range<T> right)
-        {
-            return left.CompareTo(right) <= 0;
-        }
-
-        public static bool operator >(Range<T> left, Range<T> right)
-        {
-            return left.CompareTo(right) > 0;
-        }
-
-        public static bool operator >=(Range<T> left, Range<T> right)
-        {
-            return left.CompareTo(right) >= 0;
-        }
-
-        public static bool operator <(Range<T> left, T right)
-        {
-            return left.CompareTo(right) < 0;
-        }
-
-        public static bool operator <=(Range<T> left, T right)
-        {
-            return left.CompareTo(right) <= 0;
-        }
-
-        public static bool operator >(Range<T> left, T right)
-        {
-            return left.CompareTo(right) > 0;
-        }
-
-        public static bool operator >=(Range<T> left, T right)
-        {
-            return left.CompareTo(right) >= 0;
+            return Maximum - Minimum;
         }
     }
 }
+
